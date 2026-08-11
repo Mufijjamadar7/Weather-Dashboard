@@ -1,0 +1,2 @@
+Upload this folder's contents to a GitHub repository named WeatherNow-ModernUI.
+Do not upload .env files or API keys.
